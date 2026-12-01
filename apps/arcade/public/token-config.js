@@ -5,7 +5,7 @@ window.FORGE_TOKEN = {
   status: "soon",          // "soon" before trading opens, "live" once the token can be bought
   symbol: "$FORGE",
   chain: "Elysium · Hyperliquid L2",
-  contract: "",            // HyperEVM contract address on Elysium — shown with a copy button once set
+  contract: "0xe560fea158bb70d8f7953f410522c7e45c75ba1d",          // HyperEVM contract address on Elysium — shown with a copy button once set
   buyUrl: "",              // where to buy (Elysium DEX, HYPE pool)
   chartUrl: "",            // price chart (e.g. DexScreener on Elysium)
   launchDate: "",          // ISO date-time, e.g. "2026-11-01T16:00:00Z" — shows a countdown when set
