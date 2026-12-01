@@ -1,0 +1,10 @@
+/* $FORGE brand tokens — source of truth: apps/arcade/public/hl.css */
+:root {
+  --forge-violet: #97FCE4;
+  --forge-indigo: #50D2C1;
+  --forge-mint:   #2AB3A0;
+  --forge-deep:   #1E7F72;
+  --forge-bg:     #06100F;
+  --forge-grad:      linear-gradient(120deg, #97FCE4 0%, #50D2C1 35%, #2AB3A0 100%);
+  --forge-text-grad: linear-gradient(100deg, #D4FFF4 0%, #97FCE4 20%, #50D2C1 44%, #3CC2AE 74%, #2AB3A0 100%);
+}
