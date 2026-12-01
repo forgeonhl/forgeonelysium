@@ -11,12 +11,18 @@
 
 <p align="center">
   <img alt="status" src="https://img.shields.io/badge/status-pre--launch-97FCE4" />
-  <img alt="token" src="https://img.shields.io/badge/token-not%20launched-2AB3A0" />
+  <img alt="token" src="https://img.shields.io/badge/token-Elysium%20%C2%B7%20HL%20L2-2AB3A0" />
   <img alt="runtime" src="https://img.shields.io/badge/runtime-Node%2022%20%2B%20SQLite-1f1f24" />
   <img alt="deploy" src="https://img.shields.io/badge/deploy-Docker%20%2B%20Caddy-1f1f24" />
   <img alt="license" src="https://img.shields.io/badge/license-all%20rights%20reserved-1f1f24" />
 </p>
 
+
+**CA · Elysium (Hyperliquid L2)**
+
+```
+0xe560fea158bb70d8f7953f410522c7e45c75ba1d
+```
 
 ![Landing](.github/media/landing.png)
 
@@ -53,7 +59,7 @@ Starforge is **pre-launch**. Be clear about what is live and what is not:
 | Pilot accounts without registration, score, shop, raid and leaderboard APIs | Implemented, tested end-to-end |
 | Self-hosted deployment (Docker + Caddy, automatic HTTPS, backups) | Ready; see [DEPLOY.md](DEPLOY.md) |
 | Leaderboard | Real players (best verified run each) plus AI pilots holding open spots, disclosed in the board header ("Includes AI pilots"); each real player replaces the AI pilot closest to their score |
-| $FORGE token, buy and chart links | **Not launched.** The contract address will be announced at launch |
+| $FORGE token, buy and chart links | CA: `0xe560fea158bb70d8f7953f410522c7e45c75ba1d` |
 | Run tickets (a run can't be submitted faster than real time, each counts once) | Implemented |
 | Server-side replay verification of runs | Not yet; see [Limitations](#limitations) |
 
@@ -170,4 +176,4 @@ Copyright © Starforge. All rights reserved. The source is published for reading
 
 ---
 
-<sub>Nothing in this repository is financial advice. $FORGE has not launched; any token, price or chart reference describes planned features only. Crypto assets are volatile and you can lose everything you put in.</sub>
+<sub>Nothing in this repository is financial advice. Always verify the contract address above before buying. Crypto assets are volatile and you can lose everything you put in.</sub>
